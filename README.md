@@ -86,8 +86,7 @@
 
 - 💼 Open to opportunities in **full-stack development**, **backend engineering**, or **technical leadership**
 - 📧 Reach out via GitHub or check my pinned repositories for recent work
-- 🌐 Portfolio: [Ethio Maps]([https://ethiomaps.vercel.app/])
-- 
+- 🌐 [Portfolio](https://yawkalgirma.vercel.app/): [Ethio Maps](https://ethiomaps.vercel.app/)
 
 ---
 
