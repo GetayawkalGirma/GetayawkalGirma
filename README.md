@@ -86,7 +86,8 @@
 
 - 💼 Open to opportunities in **full-stack development**, **backend engineering**, or **technical leadership**
 - 📧 Reach out via GitHub or check my pinned repositories for recent work
-- 🌐 Portfolio: [z-menu-neax.vercel.app](https://z-menu-neax.vercel.app)
+- 🌐 Portfolio: [Ethio Maps]([https://ethiomaps.vercel.app/])
+- 
 
 ---
 
